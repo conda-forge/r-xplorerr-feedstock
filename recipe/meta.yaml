@@ -3,7 +3,7 @@
 
 package:
   name: r-xplorerr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6b718025ee3ed35bf2dc0c40157205a018af593f21c23f2357181b850cab40c6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
